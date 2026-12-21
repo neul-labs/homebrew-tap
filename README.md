@@ -1,5 +1,7 @@
 # neul-labs/homebrew-tap
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 Homebrew tap for [neul-labs](https://github.com/neul-labs) tools.
 
 ## Installation
@@ -21,3 +23,7 @@ brew install stkd
 brew update
 brew upgrade rjest
 ```
+
+## License
+
+The formulae in this tap are released under the [MIT License](LICENSE). Each tool keeps its own license.
