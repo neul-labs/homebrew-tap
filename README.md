@@ -24,6 +24,10 @@ brew update
 brew upgrade rjest
 ```
 
+## Contributing
+
+New contributors are welcome. Pick a [good first issue](https://github.com/neul-labs/homebrew-tap/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22), comment "I'd like to take this", and see [CONTRIBUTING.md](CONTRIBUTING.md) for how to build, test and open a PR.
+
 ## License
 
 The formulae in this tap are released under the [MIT License](LICENSE). Each tool keeps its own license.
