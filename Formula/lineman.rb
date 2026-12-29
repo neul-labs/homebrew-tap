@@ -1,5 +1,5 @@
 class Lineman < Formula
-  desc "Wireshark-grade packet analysis. Terminal-native speed."
+  desc "Terminal-native packet analysis"
   homepage "https://github.com/lineman-project/lineman"
   version "0.1.0"
   license "MIT"

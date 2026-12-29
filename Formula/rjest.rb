@@ -1,5 +1,5 @@
 class Rjest < Formula
-  desc "A fast Jest-compatible test runner written in Rust"
+  desc "Fast Jest-compatible test runner written in Rust"
   homepage "https://github.com/neul-labs/rjest"
   version "0.1.1"
   license "MIT"
